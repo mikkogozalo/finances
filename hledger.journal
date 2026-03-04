@@ -1,0 +1,53 @@
+P 2026-01-01 hkd 7.54 php
+
+2026-01-01 starting balances
+    assets:cash:php                      1000 php
+    assets:cash:hkd                      7806.40 php
+    assets:bank:citi                   295249.33 php
+    assets:bank:mox                         5.96 php
+    assets:bank:bdo                      2521.48 php
+    assets:bank:security-bank           21015.04 php
+    assets:bank:security-bank-ess      803405.94 php
+    assets:bank:maya                     6326.73 php
+    assets:bank:maya-security-deposit  254113.64 php
+    assets:bank:gotyme                   3095.38 php
+    assets:bank:seabank                 19149.57 php
+    assets:bank:unionbank-checking      46106.38 php
+    assets:bank:unionbank-playdebit      3091.67 php
+    assets:bank:ownbank                   170.62 php
+    assets:bank:cimb-upsave               297.77 php
+    assets:bank:cimb-gcash                292.27 php
+    assets:ewallet:gcash                  452.13 php
+    assets:ewallet:grabpay                120.25 php
+    assets:ewallet:octopus-samsung        535.51 php
+    assets:ewallet:octopus               5590.24 php
+    equity:starting-balances
+
+2026-01-01 starting balances
+    liabilities:credit-card:unionbank-miles-plus    -51544.06 php
+    liabilities:credit-card:maya-landers              -607.33 php
+    liabilities:credit-card:maya-black               13670.00 php
+    liabilities:credit-card:eastwest                 -1263.35 php
+    liabilities:credit-card:citi                         0 php
+    liabilities:credit-card:amex                     -3864.74 php
+    liabilities:credit-card:standard-chartered      -19992.31 php
+    liabilities:credit-card:mox                    -107564.13 php
+    liabilities:loans:citi-loan                    -201939.37 php
+    liabilities:loans:citi-loan-2                 -1510239.40 php
+    liabilities:loans:standard-chartered           -537378.34 php
+    liabilities:loans:mox                         -4971507.57 php
+    liabilities:loans:bdo                         -3398105.10 php
+    assets:real-estate:sheridan-1402               6500000 php
+    assets:real-estate:sheridan-4305               5551040.57 php
+    assets:stocks:colfi                            1546094.06 php
+    assets:stocks:ibkr                                 493.04 php
+    assets:misc:pagibig                              92575.47 php
+    assets:misc:mpf                                515,406.41 hkd  @@  3886164.32 php
+    equity:starting-balances
+
+P 2026-03-02 hkd 7.44 php
+P 2026-03-05 hkd 7.47 php
+
+2026-03-05 mpf p/l
+    assets:misc:mpf  = 545,772.91 hkd
+    income:mpf
