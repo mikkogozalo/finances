@@ -1,53 +1,1397 @@
-P 2026-01-01 hkd 7.54 php
+commodity php
+  format 1,000.00 php
 
-2026-01-01 starting balances
-    assets:cash:php                      1000 php
-    assets:cash:hkd                      7806.40 php
-    assets:bank:citi                   295249.33 php
-    assets:bank:mox                         5.96 php
-    assets:bank:bdo                      2521.48 php
-    assets:bank:security-bank           21015.04 php
-    assets:bank:security-bank-ess      803405.94 php
-    assets:bank:maya                     6326.73 php
-    assets:bank:maya-security-deposit  254113.64 php
-    assets:bank:gotyme                   3095.38 php
-    assets:bank:seabank                 19149.57 php
-    assets:bank:unionbank-checking      46106.38 php
-    assets:bank:unionbank-playdebit      3091.67 php
-    assets:bank:ownbank                   170.62 php
-    assets:bank:cimb-upsave               297.77 php
-    assets:bank:cimb-gcash                292.27 php
-    assets:ewallet:gcash                  452.13 php
-    assets:ewallet:grabpay                120.25 php
-    assets:ewallet:octopus-samsung        535.51 php
-    assets:ewallet:octopus               5590.24 php
-    equity:starting-balances
+commodity hkd
+  format 1,000.00 hkd
 
-2026-01-01 starting balances
-    liabilities:credit-card:unionbank-miles-plus    -51544.06 php
-    liabilities:credit-card:maya-landers              -607.33 php
-    liabilities:credit-card:maya-black               13670.00 php
-    liabilities:credit-card:eastwest                 -1263.35 php
-    liabilities:credit-card:citi                         0 php
-    liabilities:credit-card:amex                     -3864.74 php
-    liabilities:credit-card:standard-chartered      -19992.31 php
-    liabilities:credit-card:mox                    -107564.13 php
-    liabilities:loans:citi-loan                    -201939.37 php
-    liabilities:loans:citi-loan-2                 -1510239.40 php
-    liabilities:loans:standard-chartered           -537378.34 php
-    liabilities:loans:mox                         -4971507.57 php
-    liabilities:loans:bdo                         -3398105.10 php
-    assets:real-estate:sheridan-1402               6500000 php
-    assets:real-estate:sheridan-4305               5551040.57 php
-    assets:stocks:colfi                            1546094.06 php
-    assets:stocks:ibkr                                 493.04 php
-    assets:misc:pagibig                              92575.47 php
-    assets:misc:mpf                                515,406.41 hkd  @@  3886164.32 php
-    equity:starting-balances
+D 1,000.00 php
 
-P 2026-03-02 hkd 7.44 php
-P 2026-03-05 hkd 7.47 php
+include 001-historical-net-worth.journal
+include 002-starting-balances.journal
+include 999-forex.journal
+
+2026-01-01 Fatmart
+    expenses:food-and-groceries:fatmart  50.00 php
+    assets:ewallet:gcash
+
+2026-01-01 Dunkin Donuts
+    expenses:food-and-groceries:dunkin-donuts   110.00 php
+    liabilities:credit-card:standard-chartered
+
+2026-01-01 McDonalds
+    expenses:food-and-groceries:mcdonalds       114.00 php
+    liabilities:credit-card:standard-chartered
+
+2026-01-01 YouTube Premium
+    expenses:subscriptions:youtube-premium  189.00 php
+    liabilities:credit-card:maya-landers
+
+2026-01-02 Telegram
+    expenses:subscriptions:telegram       215.00 php
+    liabilities:credit-card:maya-landers
+
+2026-01-02 Finance Charges
+    expenses:bank-fees:maya               27.28 php
+    liabilities:credit-card:maya-landers
+
+2026-01-02 Late Payment Fees
+    expenses:bank-fees:maya               499.95 php
+    liabilities:credit-card:maya-landers
+
+2026-01-01 Google Workspaces
+    expenses:subscriptions:google-workspaces  564.00 php
+    liabilities:credit-card:amex
+
+2026-01-01 Linode
+    expenses:subscriptions:linode  1650.00 php
+    liabilities:credit-card:mox
+
+2026-01-01 Cathay Pacific
+    expenses:travel:flights           4,929 php
+    assets:receivables:richard-donor  4,929 php
+    liabilities:credit-card:amex
+
+2026-01-02 Reconciliation Record
+    assets:bank:maya-security-deposit  1184.95 php
+    income:interest:maya
+
+2026-01-02 Reconciliation Record
+    assets:bank:gotyme      183.54 php
+    income:interest:gotyme
+
+2026-01-02 Reconciliation Record
+    assets:bank:maya      68.13 php
+    income:interest:maya
+
+2026-01-02 Google Cloud 
+    expenses:subscriptions:google-cloud   109.92 php
+    liabilities:credit-card:maya-landers
+
+2026-01-02 AWS
+    expenses:subscriptions:aws   154.00 php
+    liabilities:credit-card:mox
+
+2026-01-02 Grab
+    expenses:food-and-groceries:grab   423.00 php
+    expenses:food-and-groceries:grab   514.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-02 Grab
+    expenses:food-and-groceries:grab   1025.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-02 OpenAI
+    expenses:subscriptions:openai      1364.10 php
+    liabilities:credit-card:unionbank
+
+2026-01-02 Grab
+    expenses:food-and-groceries:grab   2229.25 php
+    liabilities:credit-card:unionbank
+
+2026-01-02 Shopee
+    expenses:hobbies:niimbot           3428.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-02 IKEA Gift to Richard Donor
+    expenses:gifts:partner             17197.00 php
+    liabilities:credit-card:unionbank
+
+
+2026-01-03 Fatmart
+    expenses:food-and-groceries:fatmart  330.00 php
+    assets:ewallet:gcash
+
+2026-01-03 Github
+    expenses:subscriptions:github  860.00 php
+    liabilities:credit-card:mox
+
+2026-01-03 Reconciliation Record
+    assets:bank:citi  = 295249.33 php
+    income:forex
+
+2026-01-03 Reconciliation Record
+    assets:bank:mox  = 5.96 php
+    income:forex
+
+2026-01-03 Reconciliation Record
+    assets:bank:ownbank      = 170.62 php
+    income:interest:ownbank
+
+2026-01-03 Reconciliation Record
+    assets:bank:security-bank      = 21,015.04 php
+    income:interest:security-bank
+
+2026-01-03 Reconciliation Record
+    assets:bank:unionbank-playdebit  = 3,091.67 php
+    income:interest:unionbank
+
+2026-01-03 Reconciliation Record
+    liabilities:credit-card:amex  = -15,565.15 php
+    income:forex
+
+2026-01-03 Reconciliation Record
+    liabilities:credit-card:mox  = -109,139.71 php
+    income:forex
+
+2026-01-03 Reconciliation Record
+    liabilities:credit-card:standard-chartered  = -21,093.71 php
+    income:forex
 
 2026-03-05 mpf p/l
     assets:misc:mpf  = 545,772.91 hkd
     income:mpf
+
+; ------------
+; Transactions start here
+
+2026-01-06 Wise Transfer
+    assets:bank:citi                -30000.00 hkd
+    assets:bank:unionbank-checking  226571.34 php
+    income:forex
+
+; Following transactions to be credited or debited in Citibank
+2026-01-20 WTW Salary
+    assets:bank:citi   78420.23 hkd
+    income:salary:wtw
+
+2026-01-20 Amex Payment
+    assets:bank:citi              -2790.26 hkd
+    liabilities:credit-card:amex
+
+2026-01-20 Citibank Payment
+    assets:bank:citi              -5492.37 hkd
+    liabilities:credit-card:citi
+
+2026-01-20 SC Payment
+    assets:bank:citi                            -14205.40 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-20 Mox Transfer
+    assets:bank:citi  -14500.00 hkd
+    assets:bank:mox    14500.00 hkd
+
+2026-01-21 Wise Transfer
+    assets:bank:citi     -40000.00 hkd
+    assets:bank:seabank  302323.06 php
+    income:forex
+
+2026-01-22 Google Adsense
+    assets:bank:citi            1479.13 hkd
+    income:sideproject:adsense
+
+2026-01-29 Citibank Bank Fees
+    assets:bank:citi         -100.00 hkd
+    expenses:bank-fees:citi
+
+2026-01-31 Citibank Interest
+    assets:bank:citi      4.14 hkd
+    income:interest:citi
+
+2026-02-02 Citibank Bonus Interest
+    assets:bank:citi      4.14 hkd
+    income:interest:citi
+
+2026-02-06 HKD Cash Withdrawal
+    assets:bank:citi  -900.00 hkd
+    assets:cash:hkd    900.00 hkd
+
+2026-02-07 Alfred Gift
+    assets:bank:citi           25.00 hkd
+    equity:receivables:alfred
+
+2026-02-09 HKD Cash Withdrawal
+    assets:bank:citi  -500.00 hkd
+    assets:cash:hkd    500.00 hkd
+
+2026-02-09 Switch 2 Controller
+    assets:bank:citi          -538.00 hkd
+    expenses:hobbies:gadgets
+
+2026-02-09 HKD Cash Withdrawal
+    assets:bank:citi  -4000.00 hkd
+    assets:cash:hkd    4000.00 hkd
+
+2026-02-20 WTW Salary
+    assets:bank:citi   93179.42 hkd
+    income:salary:wtw
+
+2026-02-20 Amex Payment
+    assets:bank:citi              -2978.44 hkd
+    liabilities:credit-card:amex
+
+2026-02-20 Citibank Credit Payment
+    assets:bank:citi              -5445.65 hkd
+    liabilities:credit-card:citi
+
+2026-02-20 Mox Transfer
+    assets:bank:citi  -14891.02 hkd
+    assets:bank:mox    14891.02 hkd
+
+2026-02-20 SC Payment
+    assets:bank:citi                            -26746.69 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-23 Google Adsense
+    assets:bank:citi            1185.74 hkd
+    income:sideproject:adsense
+
+2026-02-28 Citibank Interest
+    assets:bank:citi      5.00 hkd
+    income:interest:citi
+
+2026-03-02 Citibank Bonus Interest
+    assets:bank:citi      5.00 hkd
+    income:interest:citi
+
+2026-03-03 IBKR Transfer
+    assets:bank:citi                 -20000.00 hkd
+    assets:stocks:ibkr
+
+2026-03-05 Reconciliation Record
+    assets:bank:citi  = 30339.82 hkd
+    assets:bank:citi      = 0 php
+    income:forex
+
+; Now we proceed with BDO
+
+2026-01-02 Reconciliation Record
+    liabilities:loans:bdo  = -3426185.87 php
+    equities:magic
+
+2026-01-02 Home Loan Payment of 51,995.17
+    assets:bank:bdo         -51,995.17 php
+    liabilities:loans:bdo     26843.40 php
+    expenses:bank-fees:bdo    21824.34 php
+    expenses:insurance:bdo
+
+2026-01-13 Incoming from Unionbank Checking 52000 php
+    assets:bank:bdo                 52000.00 php
+    assets:bank:unionbank-checking
+
+2026-01-31 BDO Interest
+    assets:bank:bdo       1.86 php
+    assets:bank:bdo      -0.37 php
+    expenses:tax:bdo      0.37 php
+    income:interest:bdo
+
+2026-02-02 BDO Home Loan Payment
+    assets:bank:bdo         -51995.17 php
+    liabilities:loans:bdo    27014.40 php
+    expenses:bank-fees:bdo   21653.34 php
+    expenses:insurance:bdo
+
+2026-02-25 PH Movement
+    assets:bank:bdo      50000.00 php
+    assets:bank:seabank
+
+2026-02-27 PH Movement
+    assets:bank:bdo      5000.00 php
+    assets:bank:seabank
+
+2026-02-28 BDO Interest
+    assets:bank:bdo       0.46 php
+    assets:bank:bdo      -0.09 php
+    expenses:tax:bdo      0.09 php
+    income:interest:bdo
+
+2026-03-02 BDO Home Loan Payment
+    assets:bank:bdo         -51995.17 php
+    liabilities:loans:bdo    29265.30 php
+    expenses:bank-fees:bdo   19402.44 php
+    expenses:insurance:bdo
+
+2026-03-05 Reconciliation Record
+    assets:bank:bdo         = 5533.00 php
+    expenses:bank-fees:bdo
+
+; Maya starts now
+2026-01-12 Maya Landers
+    assets:bank:maya                      -1433.88 php
+    liabilities:credit-card:maya-landers
+
+2026-01-20 Lista
+    assets:bank:maya            -499.00 php
+    assets:ewallet:maya-wallet
+
+2026-02-18 Maya Landers
+    assets:bank:maya                      -368.79 php
+    assets:ewallet:maya-wallet             368.79 php
+    liabilities:credit-card:maya-landers   867.79 php
+    assets:ewallet:maya-wallet            -867.79 php
+
+2026-03-05 Reconciliation Record
+    assets:bank:maya      = 4052.01 php
+    income:interest:maya
+
+2026-01-28 Todoist
+    expenses:subscriptions:todoist        421.68 php
+    liabilities:credit-card:maya-landers
+
+2026-02-02 YouTube Premium
+    expenses:subscriptions:youtube-premium  189.00 php
+    liabilities:credit-card:maya-landers
+
+2026-02-02 Telegram
+    expenses:subscriptions:telegram       215.00 php
+    liabilities:credit-card:maya-landers
+
+2026-02-03 Google Cloud AI Services
+    expenses:subscriptions:google-cloud   42.11 php
+    liabilities:credit-card:maya-landers
+
+2026-02-28 Todoist
+    expenses:subscriptions:todoist        411.87 php
+    liabilities:credit-card:maya-landers
+
+2026-03-02 YouTube Premium
+    expenses:subscriptions:youtube-premium  189.00 php
+    liabilities:credit-card:maya-landers
+
+2026-03-02 Telegram
+    expenses:subscriptions:telegram       215.00 php
+    liabilities:credit-card:maya-landers
+
+2026-03-05 Maya Security Deposit
+    assets:bank:maya-security-deposit  = 255265.07 php
+    income:interest:maya
+
+; Mox bank account starts here
+
+2026-01-20 Reconciliation Record
+    assets:bank:mox              -14499.57 hkd
+    liabilities:credit-card:mox     = 0 php
+    liabilities:credit-card:mox     = 0 hkd
+    income:forex
+
+2026-01-26 Mox Loan Payment
+    liabilities:credit-card:mox  -14107.73 hkd
+    liabilities:credit-card:mox     = 0 php
+    liabilities:loans:mox
+
+2026-01-28 Dot PH Domain
+    expenses:subscriptions:dot-ph  390.15 hkd
+    liabilities:credit-card:mox
+
+2026-02-01 Linode
+    expenses:subscriptions:linode  218.83 hkd
+    liabilities:credit-card:mox
+
+2026-02-02 Amazon
+    expenses:subscriptions:amazon  19.61 hkd
+    liabilities:credit-card:mox
+
+2026-02-03 Github
+    expenses:subscriptions:github  113.97 hkd
+    liabilities:credit-card:mox
+
+2026-02-12 Cloudflare
+    expenses:subscriptions:cloudflare  40.73 hkd
+    liabilities:credit-card:mox
+
+2026-02-20 Mox Payment
+    assets:bank:mox              -14891.02 hkd
+    liabilities:credit-card:mox
+
+2026-03-05 Reconciliation Record
+    assets:bank:mox  = 0 php
+    assets:bank:mox  = 1.22 hkd
+    income:forex
+
+
+2026-01-12 Cloudflare
+    expenses:subscriptions:cloudflare  40.61 hkd
+    liabilities:credit-card:mox
+
+2026-02-26 Mox Loan Payment
+    liabilities:credit-card:mox  -14107.73 hkd
+    liabilities:loans:mox
+
+2026-03-01 Linode
+    expenses:subscriptions:linode  219.13 hkd
+    liabilities:credit-card:mox
+
+2026-03-02 Amazon
+    expenses:subscriptions:amazon  19.25 hkd
+    liabilities:credit-card:mox
+
+2026-03-03 Github
+    expenses:subscriptions:github  114.13 hkd
+    liabilities:credit-card:mox
+
+2026-03-05 Reconciliation Record
+    assets:bank:ownbank      = 170.62 php
+    income:interest:ownbank
+
+; Seabank
+
+2026-01-20 Credit Card Payment
+    assets:bank:seabank               -1300.00 php
+    liabilities:credit-card:eastwest
+
+2026-01-20 Lista
+    assets:bank:seabank           -499.00 php
+    expenses:subscriptions:lista
+
+2026-01-20 Receive from Unionbank Checking
+    assets:bank:seabank             50000.00 php
+    assets:bank:unionbank-checking
+
+2026-01-30 Reconciliation Record
+    assets:bank:seabank      = 353953.29 php
+    income:interest:seabank
+
+2026-02-01 Transfer to Martin
+    assets:bank:seabank     -16000.00 php
+    expenses:gifts:parents
+
+2026-02-27 National Bookstore
+    expenses:home-maintenance:4305  258.00 php
+    assets:bank:seabank
+
+2026-02-28 Lista
+    assets:bank:seabank           -499.00 php
+    expenses:subscriptions:lista
+
+2026-02-28 Reconciliation Record
+    assets:bank:seabank      = 269849.75 php
+    income:interest:seabank
+
+2026-03-05 Reconciliation Record
+    assets:bank:seabank      = 269945.86 php
+    income:interest:seabank
+
+; Security Bank Starts here
+2026-01-10 Security Bank Cash Withdrawal
+    assets:bank:security-bank  -1900.00 php
+    assets:cash:php             1900.00 php
+
+2026-03-05 Reconciliation Record
+    assets:bank:security-bank-ess  = 806525.72 php
+    income:interest:security-bank
+
+; Unionbank Starts Here
+
+2026-01-08 Unionbank Credit Card Payment
+    assets:bank:unionbank-checking     -89959.40 php
+    liabilities:credit-card:unionbank
+
+2026-01-20 Unionbank Bank Fees
+    assets:bank:unionbank-checking  -10.00 php
+    expenses:bank-fees:unionbank
+
+2026-02-16 Richard Donor
+    assets:bank:unionbank-checking    15000.00 php
+    equity:receivables:richard-donor
+
+2026-02-22 Unionbank Credit Card Payment
+    assets:bank:unionbank-checking     -62073.81 php
+    liabilities:credit-card:unionbank
+
+2026-01-03 Nespresso
+    expenses:food-and-groceries:shopee  2300.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-03 Shopee Gift
+    expenses:gifts:partner             168.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-05 Grab
+    expenses:food-and-groceries:grab   600.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-05 Shopee Milk
+    expenses:food-and-groceries:shopee  736.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-05 King of Opera Games
+    expenses:hobbies:games             200.99 php
+    liabilities:credit-card:unionbank
+
+2026-01-05 Grab
+    expenses:food-and-groceries:grab   529.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-05 Grab
+    expenses:food-and-groceries:grab   1146.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-06 Grab Tip
+    expenses:charity:grab-tip          50.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-07 Grab
+    expenses:food-and-groceries:grab   709.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-07 Globe Telecom
+    expenses:utilities:telco           1498.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-07 Globe Telecom
+    expenses:utilities:telco           4298.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-08 dot ph domain
+    expenses:subscriptions:dot-ph      6186.90 php
+    liabilities:credit-card:unionbank
+
+2026-01-08 Niimbot subscription
+    expenses:subscriptions:niimbot     89.89 php
+    liabilities:credit-card:unionbank
+
+2026-01-08 Niimbot Consumables
+    expenses:hobbies:niimbot           279.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-08 Oculus Quest accessories
+    expenses:hobbies:vr                697.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-08 Niimbot consumables
+    expenses:hobbies:niimbot           1294.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-08 Grab
+    expenses:food-and-groceries:grab   904.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-08 Water Filter, Dentastix
+    expenses:food-and-groceries:shopee  1550.00 php
+    expenses:dog:opex                    965.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-09 Grab
+    expenses:food-and-groceries:grab   496.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-09 Gift to Richard Donor
+    expenses:gifts:partner             224.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-09 Notebooks from Shopee
+    expenses:hobbies:writing           298.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-12 Grab
+    expenses:food-and-groceries:grab   1527.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-12 Grab Tip
+    expenses:charity:grab-tip          50.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-12 Pens from Shopee
+    expenses:hobbies:writing           148.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-13 Grab
+    expenses:food-and-groceries:grab   719.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-13 Grab
+    expenses:food-and-groceries:grab   1109.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-13 Grab
+    expenses:food-and-groceries:grab   29.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-14 Eneloop Batteries from Shopee
+    expenses:hobbies:gadgets           937.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-14 Grab
+    expenses:food-and-groceries:grab   503.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-14 Oxiclean
+    expenses:food-and-groceries:shopee  728.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-14 Apple Music
+    expenses:subscriptions:apple-music  140.39 php
+    liabilities:credit-card:unionbank
+
+2026-01-15 Grab
+    expenses:food-and-groceries:grab   1431.50 php
+    liabilities:credit-card:unionbank
+
+2026-01-15 Dog toy from Shoppe
+    expenses:dog:capex                 360.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-16 Grab
+    expenses:food-and-groceries:grab   539.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-17 Dog toy from Shoppe
+    expenses:dog:capex                 299.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-17 Grab
+    expenses:food-and-groceries:grab   539.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-19 Grab
+    expenses:food-and-groceries:grab   997.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-19 Grab
+    expenses:food-and-groceries:grab   598.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-19 Grab
+    expenses:food-and-groceries:grab   478.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-19 Grab
+    expenses:food-and-groceries:grab   846.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-19 Toothbrush Refill
+    expenses:medicine:opex             279.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-20 Grab
+    expenses:food-and-groceries:grab   642.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-20 Grab
+    expenses:food-and-groceries:grab   459.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-20 Grab
+    expenses:food-and-groceries:grab   659.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-21 Nespresso
+    expenses:food-and-groceries:shopee  2085.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-21 Microfiber for laptop
+    expenses:hobbies:gadgets           120.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-22 Grab
+    expenses:food-and-groceries:grab   824.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-22 Kitchen Rack
+    expenses:home-maintenance:1402     288.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-23 JustForFans
+    expenses:subscriptions:justforfans  1840.44 php
+    liabilities:credit-card:unionbank
+
+2026-01-23 Grab
+    expenses:food-and-groceries:grab   989.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-23 Grab
+    expenses:food-and-groceries:grab   544.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-26 Grab
+    expenses:food-and-groceries:grab   544.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-26 Grab
+    expenses:food-and-groceries:grab   644.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-27 Grab
+    expenses:food-and-groceries:grab   633.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-27 Royal Canin
+    expenses:dog:opex                  825.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-28 SCMP
+    expenses:subscriptions:scmp        261.59 php
+    liabilities:credit-card:unionbank
+
+2026-01-28 Proxyrack
+    expenses:subscriptions:proxyrack   4585.57 php
+    liabilities:credit-card:unionbank
+
+2026-01-29 Anthropic
+    expenses:subscriptions:anthropic   1221.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-30 OpenAI
+    expenses:subscriptions:openai      1364.17 php
+    liabilities:credit-card:unionbank
+
+2026-01-30 Grab
+    expenses:food-and-groceries:grab   718.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-30 Grab
+    expenses:food-and-groceries:grab   588.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-30 La Roche Posay
+    expenses:food-and-groceries:shopee  1940.00 php
+    liabilities:credit-card:unionbank
+
+2026-01-31 Grab
+    expenses:food-and-groceries:grab   387.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-02 Grab
+    expenses:food-and-groceries:grab   563.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-02 Grab
+    expenses:food-and-groceries:grab   1750.00 php
+    liabilities:credit-card:unionbank
+
+
+2026-02-02 dot ph
+    expenses:subscriptions:dot-ph      3282.36 php
+    liabilities:credit-card:unionbank
+
+2026-02-03 Grab
+    expenses:food-and-groceries:grab   549.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-03 Grab
+    expenses:food-and-groceries:grab   641.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-03 Globe Telecom
+    expenses:utilities:telco           4298.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-03 Globe Telecom
+    expenses:utilities:telco           1498.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-04 Grab
+    expenses:food-and-groceries:grab   295.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-05 Grab
+    expenses:food-and-groceries:grab   446.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-05 Grab
+    expenses:food-and-groceries:grab   790.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-06 Grab
+    expenses:food-and-groceries:grab   559.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-07 Grab
+    expenses:food-and-groceries:grab   572.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-07 Grab Tip
+    expenses:charity:grab-tip          100.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-07 Niimbot subscription
+    expenses:subscriptions:niimbot     89.89 php
+    liabilities:credit-card:unionbank
+
+2026-02-09 Overcooked
+    expenses:hobbies:games             1512.44 php
+    liabilities:credit-card:unionbank
+
+2026-02-09 Stardew Valley
+    expenses:hobbies:games             907.22 php
+    liabilities:credit-card:unionbank
+
+2026-02-14 Grab
+    expenses:food-and-groceries:grab   1431.80 php
+    liabilities:credit-card:unionbank
+
+2026-02-16 Grab
+    expenses:food-and-groceries:grab   957.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-16 Grab
+    expenses:food-and-groceries:grab   539.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-16 Grab
+    expenses:food-and-groceries:grab   687.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-16 Apple Music
+    expenses:subscriptions:apple-music  140.39 php
+    liabilities:credit-card:unionbank
+
+2026-02-18 Grab
+    expenses:food-and-groceries:grab   948.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-18 Windy
+    expenses:subscriptions:windy       887.79 php
+    liabilities:credit-card:unionbank
+
+2026-02-18 dot ph
+    expenses:subscriptions:dot-ph      3222.92 php
+    liabilities:credit-card:unionbank
+
+2026-02-18 Shopee
+    expenses:medicine:capex            966.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-18 Grab
+    expenses:food-and-groceries:grab   679.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-19 Grab
+    expenses:food-and-groceries:grab   749.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-19 Grab
+    expenses:food-and-groceries:grab   717.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-21 Grab
+    expenses:food-and-groceries:grab   434.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-21 Mario Kart
+    expenses:hobbies:games             4806.85 php
+    liabilities:credit-card:unionbank
+
+2026-02-23 Grab
+    expenses:food-and-groceries:grab   513.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-23 Grab
+    expenses:food-and-groceries:grab   664.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-23 Grab
+    expenses:food-and-groceries:grab   534.35 php
+    liabilities:credit-card:unionbank
+
+2026-02-24 JustForFans
+    expenses:subscriptions:justforfans  1800.56 php
+    liabilities:credit-card:unionbank
+
+2026-02-24 Grab
+    expenses:food-and-groceries:grab   497.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-24 Grab
+    expenses:food-and-groceries:grab   459.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-25 Grab
+    expenses:food-and-groceries:grab   664.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-26 Grab
+    expenses:food-and-groceries:grab   650.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-26 Dog Leash
+    expenses:dog:capex                 595.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-26 Grab
+    expenses:food-and-groceries:grab   1009.75 php
+    liabilities:credit-card:unionbank
+
+2026-02-26 NowServing
+    expenses:medicine:nowserving       705.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-26 Grab
+    expenses:food-and-groceries:grab   664.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-26 Grab
+    expenses:food-and-groceries:grab   449.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-27 Grab
+    expenses:food-and-groceries:grab   589.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-27 Grab
+    expenses:food-and-groceries:grab   679.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-28 OpenAI
+    expenses:subscriptions:openai      6688.36 php
+    liabilities:credit-card:unionbank
+
+2026-02-28 Grab
+    expenses:food-and-groceries:grab   1433.00 php
+    liabilities:credit-card:unionbank
+
+2026-02-28 ProxyRack
+    expenses:subscriptions:proxyrack   4478.81 php
+    liabilities:credit-card:unionbank
+
+2026-02-28 SCMP
+    expenses:subscriptions:scmp        261.59 php
+    liabilities:credit-card:unionbank
+
+2026-03-02 Grab
+    expenses:food-and-groceries:grab   316.00 php
+    liabilities:credit-card:unionbank
+
+2026-03-02 Anthropic
+    expenses:subscriptions:anthropic   1194.82 php
+    liabilities:credit-card:unionbank
+
+2026-03-02 Grab
+    expenses:food-and-groceries:grab   809.00 php
+    liabilities:credit-card:unionbank
+
+2026-03-02 OpenAI
+    expenses:subscriptions:openai      1338.21 php
+    liabilities:credit-card:unionbank
+
+2026-03-03 Grab
+    expenses:food-and-groceries:grab   559.00 php
+    liabilities:credit-card:unionbank
+
+2026-03-03 Nespresso
+    expenses:food-and-groceries:shopee  1139.00 php
+    liabilities:credit-card:unionbank
+
+2026-03-04 Grab
+    expenses:food-and-groceries:grab   767.00 php
+    liabilities:credit-card:unionbank
+
+2026-03-05 Grab
+    expenses:food-and-groceries:grab   378.00 php
+    liabilities:credit-card:unionbank
+
+; Now, we are moving to our AMEX Credit CARD!!!
+
+2026-01-01 Google One
+    expenses:subscriptions:google-one  148.56 hkd
+    liabilities:credit-card:amex
+
+2026-01-06 Medium
+    expenses:subscriptions:medium  39.72 hkd
+    liabilities:credit-card:amex
+
+2026-01-08 Grab
+    expenses:food-and-groceries:grab  83.00 hkd
+    liabilities:credit-card:amex
+
+2026-01-12 Cursor
+    expenses:subscriptions:cursor  159.05 hkd
+    liabilities:credit-card:amex
+
+2026-01-13 Cleanup Buddy
+    expenses:hobbies:software     15.83 hkd
+    liabilities:credit-card:amex
+
+2026-01-14 Grab
+    expenses:food-and-groceries:grab  75.12 hkd
+    liabilities:credit-card:amex
+
+2026-01-15 New York Times
+    expenses:subscriptions:new-york-times  7.95 hkd
+    liabilities:credit-card:amex
+
+2026-01-15 SMTP.com
+    expenses:subscriptions:smtp   198.94 hkd
+    liabilities:credit-card:amex
+
+2026-01-20 Reconciliation Record
+    liabilities:credit-card:amex  = 0 hkd
+    liabilities:credit-card:amex  = 0 php
+    income:forex
+
+2026-01-21 Microsoft 365
+    expenses:subscriptions:microsoft-365  102 hkd
+    liabilities:credit-card:amex
+
+2026-01-22 Netflix
+    expenses:subscriptions:netflix  108 hkd
+    liabilities:credit-card:amex
+
+2026-01-26 Grab
+    expenses:food-and-groceries:grab  96.65 hkd
+    liabilities:credit-card:amex
+
+2026-01-31 SetApp
+    expenses:subscriptions:setapp  99.50 hkd
+    liabilities:credit-card:amex
+
+2026-02-01 Google Workspaces
+    expenses:subscriptions:google-workspaces  74.97 hkd
+    liabilities:credit-card:amex
+
+2026-02-01 Google One
+    expenses:subscriptions:google-one  148.76 hkd
+    liabilities:credit-card:amex
+
+2026-02-06 SCMP
+    expenses:subscriptions:scmp   478.25 hkd
+    liabilities:credit-card:amex
+
+2026-02-06 Octopus Transfer
+    assets:ewallet:octopus       300 hkd
+    liabilities:credit-card:amex
+
+2026-02-06 Octopus Transfer
+    assets:ewallet:octopus       300 hkd
+    liabilities:credit-card:amex
+
+2026-02-06 Medium
+    expenses:subscriptions:medium  39.85 hkd
+    liabilities:credit-card:amex
+
+2026-02-06 EAST HK - Travel Drinks
+    expenses:travel:drinks        463.00 hkd
+    liabilities:credit-card:amex
+
+2026-02-08 Octopus Transfer
+    assets:ewallet:octopus       600 hkd
+    liabilities:credit-card:amex
+
+2026-02-12 New York Times
+    expenses:subscriptions:new-york-times  7.97 hkd
+    liabilities:credit-card:amex
+
+2026-02-12 Cursor
+    expenses:subscriptions:cursor  159.49 hkd
+    liabilities:credit-card:amex
+
+2026-02-21 Microsoft 365
+    expenses:subscriptions:microsoft-365  102 hkd
+    liabilities:credit-card:amex
+
+2026-02-22 Netflix
+    expenses:subscriptions:netflix  108 hkd
+    liabilities:credit-card:amex
+
+2026-02-25 AsiaMiles
+    expenses:travel:flights       1320 hkd
+    liabilities:credit-card:amex
+
+2026-02-28 SetApp
+    expenses:subscriptions:setapp  99.70 hkd
+    liabilities:credit-card:amex
+
+2026-03-01 Google Workspaces
+    expenses:subscriptions:google-workspaces  75.11 hkd
+    liabilities:credit-card:amex
+
+2026-03-01 Google One
+    expenses:subscriptions:google-one  152.50 hkd
+    liabilities:credit-card:amex
+
+2026-03-03 Flightradar24 Annual
+    expenses:subscriptions:flightradar24  279.31 hkd
+    liabilities:credit-card:amex
+
+; We are now in Citibank!!
+2026-01-05 Citibank Loan payment
+    liabilities:credit-card:citi  -1,461.33 hkd
+    liabilities:loans:citi-loan     1374.82 hkd
+    expenses:bank-fees:citi
+
+2026-01-05 Citibank Loan payment
+    liabilities:credit-card:citi   -3,713.33 hkd
+    liabilities:loans:citi-loan-2    2991.35 hkd
+    expenses:bank-fees:citi
+
+2026-01-04 Goldilocks
+    expenses:food-and-groceries:goldilocks  47.31 hkd
+    liabilities:credit-card:citi
+
+2026-01-05 UNHCR
+    expenses:charity:unhcr        270.40 hkd
+    liabilities:credit-card:citi
+
+2026-02-05 Citibank Loan payment
+    liabilities:credit-card:citi  -1,461.33 hkd
+    liabilities:loans:citi-loan     1379.02 hkd
+    expenses:bank-fees:citi
+
+2026-02-05 Citibank Loan payment
+    liabilities:credit-card:citi   -3,713.33 hkd
+    liabilities:loans:citi-loan-2    3002.15 hkd
+    expenses:bank-fees:citi
+
+2026-02-04 UNHCR
+    expenses:charity:unhcr        270.99 hkd
+    liabilities:credit-card:citi
+
+2026-03-04 Loan Balances Assertion
+    liabilities:loans:citi-loan      = -25555.83 hkd
+    liabilities:loans:citi-loan           = 0 php
+    liabilities:loans:citi-loan-2   = -194006.50 hkd
+    liabilities:loans:citi-loan-2         = 0 php
+    liabilities:loans:mox                 = 0 php
+    liabilities:loans:mox          = -644,438.77 hkd
+    equity:magic
+
+; Standard Chartered Here we go
+2026-01-03 Cafe Juanita Dining out
+    expenses:dining-out:cafe-juanity            298.93 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-05 JTs Manukan Dining out
+    expenses:dining-out:jt-manukan              101.68 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-06 EAST HK Hotel travel
+    expenses:travel:hotel                       4219.99 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-08 SC Loan Payment
+    liabilities:credit-card:standard-chartered  -4,084.66 hkd
+    liabilities:loans:standard-chartered          3828.15 hkd
+    expenses:bank-fees:standard-chartered
+
+2026-01-08 Zyte subscription
+    expenses:subscriptions:zyte                 55.61 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-09 Climb Central
+    expenses:hobbies:lifestyle                  20.19 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-09 Starbucks Dining out
+    expenses:dining-out:starbucks               28.26 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-09 Yellow Cab (dining out)
+    expenses:dining-out:yellow-cab              40.23 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-09 Climb Central
+    expenses:hobbies:lifestyle                  114.41 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-09 Yellow Cab
+    expenses:dining-out:yellow-cab              205.67 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-10 Reconciliation Record
+    liabilities:credit-card:standard-chartered  = -11964.15 hkd
+    liabilities:credit-card:standard-chartered       = 0 php
+    income:forex
+
+2026-01-09 Savemore (grocery)
+    expenses:food-and-groceries:savemore        3.36 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-11 Watson Vantage (grocery)
+    expenses:food-and-groceries:watson-vantage  61.89 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-12 Sheridan Association Dues
+    expenses:home-maintenance:4305              5424.00 php
+    liabilities:credit-card:standard-chartered
+
+2026-01-12 Sheridan Utilities
+    expenses:utilities:electricity              5440.00 php
+    expenses:utilities:water                     344.79 php
+    liabilities:credit-card:standard-chartered
+
+2026-01-14 Clean Fuel
+    expenses:car:fuel                           288.27 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-15 McDonalds (dining out)
+    expenses:dining-out:mcdonalds               36.03 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-16 The Premier Samgyupsal (dining out)
+    expenses:dining-out:the-premier-samgyupsal  187.98 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-17 Bo's Coffee (dining out)
+    expenses:dining-out:bos-coffee              22.13 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-17 Mercury Drug
+    expenses:medicine                           53.86 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-17 Bo's Coffee
+    expenses:dining-out:bos-coffee              56.97 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-18 Bo's Coffee
+    expenses:dining-out:bos-coffee              22.13 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-20 Supreme
+    expenses:utilities:telco                    78.00 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-23 Starbucks
+    expenses:dining-out:starbucks               28.30 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-23 Nihon Bashitei
+    expenses:dining-out:nihon-bashitei          304.55 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-24 Starbucks
+    expenses:dining-out:starbucks               10.12 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-24 McDonalds
+    expenses:dining-out:mcdonalds               15.39 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-24 Starbucks
+    expenses:dining-out:starbucks               18.91 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-24 Jollibee
+    expenses:dining-out:jollibee                61.03 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-24 Muji Estancia
+    expenses:travel:misc                        93.84 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-01-24 IQOS
+    expenses:vices:smoking                      216.04 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-06 Wellcome
+    expenses:food-and-groceries:wellcome        44.90 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-07 SC Loan Payment
+    liabilities:credit-card:standard-chartered  -4084.66 hkd
+    liabilities:loans:standard-chartered         3814.97 hkd
+    expenses:bank-fees:standard-chartered
+
+2026-02-07 Muji
+    expenses:travel:misc                        54.00 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-07 The Murray
+    expenses:travel:food                        142.00 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-07 Shake Shack
+    expenses:travel:food                        266.00 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-07 GU HK
+    expenses:clothing:gu                        446.00 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-07 La Vache
+    expenses:travel:food                        1112.00 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-08 Zyte subscription
+    expenses:subscriptions:zyte                 55.78 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-08 McDonalds HK
+    expenses:travel:food                        76.50 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-08 Bakehouse
+    expenses:travel:food                        86.00 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-08 Bedana
+    expenses:travel:food                        276.00 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-09 Winston Coffee
+    expenses:travel:food                        94.00 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-09 Shake Shack
+    expenses:travel:food                        244.00 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-10 Reconciliation Record
+    liabilities:credit-card:standard-chartered  = -8111.14 hkd
+    liabilities:credit-card:standard-chartered      = 0 php
+    income:forex
+
+2026-02-14 Mercury Drug
+    expenses:medicine                           66.73 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-17 Nihon Bashitei
+    expenses:dining-out:nihon-bashitei          312.57 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-17 Shakeys
+    expenses:dining-out:shakeys                 113.95 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-18 Sheridan Association Dues
+    expenses:home-maintenance:4305              62376.00 php
+    expenses:home-maintenance:1402              62376.00 php
+    liabilities:credit-card:standard-chartered
+
+2026-02-18 Sheridan Utilities
+    expenses:utilities:electricity              6452.80 php
+    expenses:utilities:water                     340.74 php
+    liabilities:credit-card:standard-chartered
+
+2026-02-19 Terraza Martinez
+    expenses:dining-out:terraza-martinez        3729.77 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-20 Supreme
+    expenses:utilities:telco                    102.00 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-20 Versus Barcade
+    expenses:dining-out:versus-barcade          75.14 hkd
+    expenses:dining-out:versus-barcade          37.57 hkd
+    expenses:dining-out:versus-barcade          37.57 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-21 Clean Fuel
+    expenses:car:fuel                           305.45 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-21 IQOS
+    expenses:vices:smoking                      133.30 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-21 Starbucks
+    expenses:dining-out:starbucks               61.97 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-27 Lola Nors
+    expenses:dining-out:lola-nors               221.65 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-02-28 Starbucks
+    expenses:dining-out:starbucks               57.58 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-03-01 Starbucks
+    expenses:dining-out:starbucks               67.98 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-03-01 Goldilocks
+    expenses:food-and-groceries:goldilocks      34.68 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-03-02 IQOS
+    expenses:vices:smoking                      66.59 hkd
+    liabilities:credit-card:standard-chartered
+
+2026-03-05 Reconciliation Record
+    liabilities:credit-card:standard-chartered  = -4931.25 hkd
+    liabilities:credit-card:standard-chartered      = 0 php
+    income:forex
+
+include gcash.journal
+include stocks.journal

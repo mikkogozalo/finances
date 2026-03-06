@@ -1,0 +1,275 @@
+; These are historical data
+
+2024-05-01 historical
+    assets:net-worth-historical  5088327.78 php
+    equity:historical
+
+2024-06-01 historical
+    assets:net-worth-historical  = 5277340.32 php
+    equity:historical
+
+2024-08-01 historical
+    assets:net-worth-historical  = 6355379.12 php
+    equity:historical
+
+2024-09-01 historical
+    assets:net-worth-historical  = 6834245.81 php
+    equity:historical
+
+2024-10-01 historical
+    assets:net-worth-historical  = 6848372.55 php
+    equity:historical
+
+2024-11-01 historical
+    assets:net-worth-historical  = 7550968.85 php
+    equity:historical
+
+2024-12-01 historical
+    assets:net-worth-historical  = 6884280.47 php
+    equity:historical
+
+2025-01-01 historical
+    assets:net-worth-historical  = 7164085.86 php
+    equity:historical
+
+2025-02-01 historical
+    assets:net-worth-historical  = 7476507.05 php
+    equity:historical
+
+2025-03-01 historical
+    assets:net-worth-historical  = 9074508.52 php
+    equity:historical
+
+2025-04-01 historical
+    assets:net-worth-historical  = 9058500.03 php
+    equity:historical
+
+2025-05-01 historical
+    assets:net-worth-historical  = 9474786.41 php
+    equity:historical
+
+2025-06-01 historical
+    assets:net-worth-historical  = 9969205.41 php
+    equity:historical
+
+
+2025-07-01 historical
+    assets:net-worth-historical  = 10631381.90 php
+    equity:historical
+
+2025-08-01 historical
+    assets:net-worth-historical  = 11132420.03 php
+    equity:historical
+
+2025-09-01 historical
+    assets:net-worth-historical  = 11444024.46 php
+    equity:historical
+
+2025-10-01 historical
+    assets:net-worth-historical  = 11161125.90 php
+    equity:historical
+
+2025-11-01 historical
+    assets:net-worth-historical  = 7828932.07 php
+    equity:historical
+
+2025-12-01 historical
+    assets:net-worth-historical  = 8219079.92 php
+    equity:historical
+
+P 2026-01-01 hkd 7.54 php
+
+2026-01-01 end historical data
+    assets:net-worth-historical  = 0 php
+    equity:historical
+
+2026-01-01 starting balances
+    assets:cash:php                      1000 php
+    assets:cash:hkd                      7806.40 php
+    assets:bank:citi                   305374.15 php
+    assets:bank:mox                        13.68 php
+    assets:bank:bdo                     54585.01 php
+    assets:bank:security-bank           20979.22 php
+    assets:bank:security-bank-ess      803405.94 php
+    assets:bank:maya                     6258.60 php
+    assets:bank:maya-security-deposit  252928.70 php
+    assets:bank:gotyme                   2911.84 php
+    assets:bank:seabank                 19336.51 php
+    assets:bank:unionbank-checking      46106.38 php
+    assets:bank:unionbank-playdebit      3001.67 php
+    assets:bank:ownbank                 -2153.67 php
+    assets:bank:cimb-upsave               297.77 php
+    assets:bank:cimb-gcash                292.27 php
+    assets:ewallet:gcash                  832.13 php
+    assets:ewallet:grabpay                120.25 php
+    assets:ewallet:octopus-samsung        535.51 php
+    assets:ewallet:octopus               5590.24 php
+    equity:starting-balances
+
+2026-01-01 starting balances
+    liabilities:credit-card:unionbank-miles-plus    -51544.06 php
+    liabilities:credit-card:maya-landers              -607.73 php
+    liabilities:credit-card:maya-black               13670.00 php
+    liabilities:credit-card:eastwest                 -1263.35 php
+    liabilities:credit-card:citi                         0 php
+    liabilities:credit-card:amex                     -3864.74 php
+    liabilities:credit-card:standard-chartered      -19992.31 php
+    liabilities:credit-card:mox                    -107546.14 php
+    liabilities:loans:citi-loan                    -201939.37 php
+    liabilities:loans:citi-loan-2                 -1510239.40 php
+    liabilities:loans:standard-chartered           -537378.34 php
+    liabilities:loans:mox                         -4971507.57 php
+    liabilities:loans:bdo                         -3425364.31 php
+    assets:real-estate:sheridan-1402               6500000 php
+    assets:real-estate:sheridan-4305               5551040.57 php
+    assets:stocks:colfi                            1546094.06 php
+    assets:stocks:ibkr                                 493.04 php
+    assets:misc:pagibig                              92575.47 php
+    assets:misc:mpf                                515,406.41 hkd  @@  3886164.32 php
+    equity:historical-balances
+
+2026-01-01 Fatmart
+    expenses:food-and-groceries:fatmart  50.00 php
+    assets:ewallet:gcash
+
+2026-01-01 Dunkin Donuts
+    expenses:food-and-groceries:dunkin-donuts  110.00 php
+    liabilities:credit-card:standard-chartered
+
+; McDonalds for 114 php charged to SC credit card
+2026-01-01 McDonalds
+    expenses:food-and-groceries:mcdonalds  114.00 php
+    liabilities:credit-card:standard-chartered
+
+; YouTube Premium sub for 189, charged to Landers credit card
+2026-01-01 YouTube Premium
+    expenses:subscriptions:youtube-premium  189.00 php
+    liabilities:credit-card:maya-landers
+
+; Google Workspaces for 564 charged to amex
+2026-01-01 Google Workspaces
+    expenses:subscriptions:google-workspaces  564.00 php
+    liabilities:credit-card:amex
+
+; Linode for 1650 charged to Mox credit card
+2026-01-01 Linode
+    expenses:subscriptions:linode  1650.00 php
+    liabilities:credit-card:mox
+
+; Cathay Pacific work expense for 9858 php charged to amex
+2026-01-01 Cathay Pacific
+    expenses:work:travel  9858.00 php
+    liabilities:credit-card:amex
+
+; Interest of 1184.95 earned in Maya Security Deposit
+2026-01-02 Maya Interest
+    assets:bank:maya-security-deposit  1184.95 php
+    income:interest:maya
+
+2026-01-02 GoTyme Interest
+    assets:bank:gotyme  183.54 php
+    income:interest:gotyme
+
+2026-01-02 Maya Interest
+    assets:bank:maya  68.13 php
+    income:interest:maya
+
+2026-01-02 Google Cloud  ; AI Services
+    expenses:subscriptions:google-cloud  109.92 php
+    liabilities:credit-card:maya-landers
+
+2026-01-02 AWS
+    expenses:subscriptions:aws  154.00 php
+    liabilities:credit-card:mox
+
+2026-01-02 Grab
+    expenses:food-and-groceries:grab  423.00 php
+    expenses:food-and-groceries:grab  514.00 php
+    liabilities:credit-card:unionbank-miles-plus
+
+2026-01-02 Landers Bank Fees
+    expenses:bank-fees:landers  527.23 php
+    liabilities:credit-card:maya-landers
+
+2026-01-02 Grab
+    expenses:food-and-groceries:grab  1025.00 php
+    liabilities:credit-card:unionbank-miles-plus
+
+2026-01-02 OpenAI
+    expenses:subscriptions:openai  1364.10 php
+    liabilities:credit-card:unionbank-miles-plus
+
+2026-01-02 Grab
+    expenses:food-and-groceries:grab  2229.25 php
+    liabilities:credit-card:unionbank-miles-plus
+
+2026-01-02 Shopee
+    expenses:hobbies:random  3428.00 php
+    liabilities:credit-card:unionbank-miles-plus
+    
+2026-01-02 IKEA Gift to Richard Donor
+    expenses:gifts:partner  17197.00 php
+    liabilities:credit-card:unionbank-miles-plus
+
+
+2026-01-03 Fatmart
+    expenses:food-and-groceries:fatmart  330.00 php
+    assets:ewallet:gcash
+
+2026-01-03 Shopee
+    expenses:food-and-groceries:shopee  736.00 php
+    liabilities:credit-card:unionbank-miles-plus
+
+2026-01-03 Github
+    expenses:subscriptions:github  860.00 php
+    liabilities:credit-card:mox
+
+2026-01-03 Grab
+    expenses:food-and-groceries:grab  1146.00 php
+    liabilities:credit-card:unionbank-miles-plus
+    
+; Start manual reconciliation
+
+; Balance in Citi should be 295,249.33, the difference will go to income:forex
+2026-01-03 Citi Forex
+    assets:bank:citi  = 295249.33 php
+    income:forex
+
+2026-01-03 Mox Assertion
+    assets:bank:mox  = 5.96 php
+    income:forex
+
+2026-01-03 Ownbank Assertion (rest is interest)
+    assets:bank:ownbank  = 170.62 php
+    income:interest:ownbank
+
+2026-01-03 Seabank Assertion
+    assets:bank:seabank  = 19,149.57 php
+    income:interest:seabank
+
+2026-01-03 Security Bank Assertion
+    assets:bank:security-bank  = 21,015.04 php
+    income:interest:security-bank
+
+2026-01-03 UB Playdebit Assertion
+    assets:bank:unionbank-playdebit  = 3,091.67 php
+    income:interest:unionbank
+
+2026-01-03 Amex Assertion
+    liabilities:credit-card:amex  = -15,565.15 php
+    income:forex
+
+2026-01-03 Mox Credit Card Assertion
+    liabilities:credit-card:mox  = -109,139.71 php
+    income:forex
+
+2026-01-03 SC Cathay Assertion
+    liabilities:credit-card:standard-chartered  = -21,093.71 php
+    income:forex
+
+P 2026-03-02 hkd 7.44 php
+P 2026-03-05 hkd 7.47 php
+
+2026-03-05 mpf p/l
+    assets:misc:mpf  = 545,772.91 hkd
+    income:mpf

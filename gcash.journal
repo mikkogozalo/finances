@@ -1,0 +1,307 @@
+2026-01-06 Payment to Halfdozenplusone | Ref: 0000431898914
+    expenses:food-and-groceries:delilife   220.00 php
+    assets:ewallet:gcash      -220.00 php
+
+2026-01-06 Received GCash from Seabank with account ending in 9211 and invno:20260106LAUIPHM2XXXB000000238259158 | Ref: 4036530312286
+    assets:ewallet:gcash   5,000.00 php
+    assets:bank:seabank   -5,000.00 php
+
+2026-01-06 Payment to Bellyrub Pet Ser 1201 | Ref: 0000433214916
+    expenses:dog:opex   500.00 php
+    assets:ewallet:gcash      -500.00 php
+
+2026-01-07 Transfer from 09496243842 to 09266725855 | Ref: 8036568115922
+    assets:ewallet:gcash        4,167.00 php
+    equity:old-receivables:ku  -4,167.00 php
+
+2026-01-08 Payment to UJ Sunshine 100 | Ref: 0000441655598
+    expenses:vices:smoking   1,716.00 php
+    assets:ewallet:gcash      -1,716.00 php
+
+2026-01-09 Transfer from 09266725855 to 09166068572 | Ref: 4036615261949
+    expenses:untracked:gcash   808.00 php
+    assets:ewallet:gcash      -808.00 php
+
+2026-01-11 Received GCash from Seabank with account ending in 9211 and invno:20260111LAUIPHM2XXXB000000241482595 | Ref: 4036692952057
+    assets:ewallet:gcash   1,000.00 php
+    assets:bank:seabank   -1,000.00 php
+
+2026-01-12 Transfer from 09266725855 to 09178755481 | Ref: 4036730670593
+    expenses:vices:poppers   2,700.00 php
+    assets:ewallet:gcash      -2,700.00 php
+
+2026-01-14 Payment to Bellyrub Pet Ser 1201 | Ref: 0000463987193
+    expenses:dog:opex   750.00 php
+    assets:ewallet:gcash      -750.00 php
+
+2026-01-14 Transfer from 09266725855 to 09999326401 (Unsure) | Ref: 4036795131714
+    expenses:spa:lasema   1,650.00 php
+    assets:ewallet:gcash      -1,650.00 php
+
+2026-01-15 Transfer from 09266725855 to 09604750645 | Ref: 4036815827659
+    expenses:food-and-groceries:fatmart   84.00 php
+    assets:ewallet:gcash                 -84.00 php
+
+2026-01-17 Payment to UJ Sunshine 100 | Ref: 0000476121202
+    expenses:vices:smoking   1,784.00 php
+    assets:ewallet:gcash      -1,784.00 php
+
+2026-01-21 Received GCash from Seabank with account ending in 9211 and invno:20260121LAUIPHM2XXXB000000248566306 | Ref: 4037019382087
+    assets:ewallet:gcash     5,000.00 php
+    assets:bank:seabank  -5,000.00 php
+
+2026-01-21 Payment to Halfdozenplusone | Ref: 0000490463808
+    expenses:food-and-groceries:delilife   260.00 php
+    assets:ewallet:gcash      -260.00 php
+
+2026-01-21 Payment to Bellyrub Pet Ser 1201 | Ref: 0000491079408
+    expenses:dog:opex   500.00 php
+    assets:ewallet:gcash      -500.00 php
+
+2026-01-22 Payment to Halfdozenplusone | Ref: 0000493877184
+    expenses:food-and-groceries:delilife   458.00 php
+    assets:ewallet:gcash      -458.00 php
+
+2026-01-23 Payment to Halfdozenplusone | Ref: 0000497366793
+    expenses:food-and-groceries:delilife   359.00 php
+    assets:ewallet:gcash      -359.00 php
+
+2026-01-24 Payment to Halfdozenplusone | Ref: 0000400848483
+    expenses:food-and-groceries:delilife   359.00 php
+    assets:ewallet:gcash      -359.00 php
+
+2026-01-25 Transfer from 09266725855 to 09289538003 | Ref: 4037151392155
+    expenses:dog:opex   250.00 php
+    assets:ewallet:gcash      -250.00 php
+
+2026-01-25 Transfer from 09266725855 to 09669453065 | Ref: 4037151466817
+    expenses:untracked:gcash   280.00 php
+    assets:ewallet:gcash      -280.00 php
+
+2026-01-25 Transfer from 09266725855 to 09772408328 | Ref: 4037151520283
+    expenses:untracked:gcash   160.00 php
+    assets:ewallet:gcash      -160.00 php
+
+2026-01-25 Transfer from 09266725855 to 09679027779 | Ref: 4037151689364
+    expenses:food-and-groceries:delilife   190.00 php
+    assets:ewallet:gcash      -190.00 php
+
+2026-01-25 Transfer from 09266725855 to 09952929345 | Ref: 4037152936230
+    expenses:untracked:gcash   150.00 php
+    assets:ewallet:gcash      -150.00 php
+
+2026-01-26 Payment to Halfdozenplusone | Ref: 0000407729541
+    expenses:food-and-groceries:delilife   190.00 php
+    assets:ewallet:gcash      -190.00 php
+
+2026-01-27 Transfer from 09266725855 to 09604750645 | Ref: 4037216161635
+    expenses:food-and-groceries:fatmart   193.00 php
+    assets:ewallet:gcash                 -193.00 php
+
+2026-01-28 Payment to Halfdozenplusone | Ref: 0000416110081
+    expenses:food-and-groceries:delilife   260.00 php
+    assets:ewallet:gcash      -260.00 php
+
+2026-01-28 Payment to UJ Sunshine 100 | Ref: 0000417238566
+    expenses:vices:smoking   440.00 php
+    assets:ewallet:gcash      -440.00 php
+
+2026-01-29 Transfer from 09266725855 to 09190601292 | Ref: 4037278326795
+    expenses:untracked:gcash   238.00 php
+    assets:ewallet:gcash      -238.00 php
+
+2026-01-30 Transfer from 09266725855 to 09190601292 | Ref: 4037302261688
+    expenses:dog:opex   250.00 php
+    assets:ewallet:gcash      -250.00 php
+
+2026-01-30 Received GCash from Seabank with account ending in 9211 and invno:20260130LAUIPHM2XXXB000000255456630 | Ref: 4037314233121
+    assets:ewallet:gcash   5,000.00 php
+    assets:bank:seabank   -5,000.00 php
+
+2026-01-30 Payment to Bellyrub Pet Ser 1201 | Ref: 0000423973456
+    expenses:dog:opex   550.00 php
+    assets:ewallet:gcash      -550.00 php
+
+2026-01-31 Transfer from 09266725855 to 09068507473 | Ref: 4037349706792
+    expenses:untracked:gcash   160.00 php
+    assets:ewallet:gcash      -160.00 php
+
+2026-01-31 Transfer from 09266725855 to 09925799768 | Ref: 4037349786109
+    expenses:untracked:gcash   100.00 php
+    assets:ewallet:gcash      -100.00 php
+
+2026-01-31 Transfer from 09266725855 to 09667259809 | Ref: 4037349856516
+    expenses:food-and-groceries:delilife   190.00 php
+    assets:ewallet:gcash      -190.00 php
+
+2026-01-31 Transfer from 09266725855 to 09154953672 | Ref: 4037350575598
+    expenses:untracked:gcash   139.00 php
+    assets:ewallet:gcash      -139.00 php
+
+2026-02-04 Payment to Halfdozenplusone | Ref: 0000440589444
+    expenses:food-and-groceries:delilife   190.00 php
+    assets:ewallet:gcash      -190.00 php
+
+2026-02-05 Payment to Halfdozenplusone | Ref: 0000445726381
+    expenses:food-and-groceries:delilife   260.00 php
+    assets:ewallet:gcash      -260.00 php
+
+2026-02-05 Transfer from 09266725855 to 09189911393 | Ref: 4037511251400
+    expenses:untracked:gcash   1,200.00 php
+    assets:ewallet:gcash      -1,200.00 php
+
+2026-02-05 Received GCash from Seabank with account ending in 9211 and invno:20260205LAUIPHM2XXXB000000260085261 | Ref: 4037514216256
+    assets:ewallet:gcash   3,000.00 php
+    assets:bank:seabank   -3,000.00 php
+
+2026-02-05 Payment to Bellyrub Pet Ser 1201 | Ref: 0000446275533
+    expenses:dog:opex   1,000.00 php
+    assets:ewallet:gcash      -1,000.00 php
+
+2026-02-05 Transfer from 09266725855 to 09568556569 | Ref: 4037514775253
+    expenses:food-and-groceries:delilife   200.00 php
+    assets:ewallet:gcash      -200.00 php
+
+2026-02-09 Payment to Bancnet P2M Send | Ref: 0000462354926
+    expenses:untracked:gcash   2,175.00 php
+    assets:ewallet:gcash      -2,175.00 php
+
+2026-02-10 Payment to UJ Sunshine 100 | Ref: 0000462382979
+    expenses:vices:smoking   1,687.00 php
+    assets:ewallet:gcash      -1,687.00 php
+
+2026-02-10 Payment to Halfdozenplusone | Ref: 0000463330848
+    expenses:food-and-groceries:delilife   440.00 php
+    assets:ewallet:gcash      -440.00 php
+
+2026-02-10 Payment to Halfdozenplusone | Ref: 0000464940571
+    expenses:food-and-groceries:delilife   260.00 php
+    assets:ewallet:gcash      -260.00 php
+
+2026-02-11 Received GCash from Seabank with account ending in 9211 and invno:20260211LAUIPHM2XXXB000000263966576 | Ref: 4037694279292
+    assets:ewallet:gcash   5,000.00 php
+    assets:bank:seabank   -5,000.00 php
+
+2026-02-11 Payment to Halfdozenplusone | Ref: 0000466887501
+    expenses:food-and-groceries:delilife   440.00 php
+    assets:ewallet:gcash      -440.00 php
+
+2026-02-11 Payment to Halfdozenplusone | Ref: 0000468341803
+    expenses:food-and-groceries:delilife   260.00 php
+    assets:ewallet:gcash      -260.00 php
+
+2026-02-12 Payment to Halfdozenplusone | Ref: 0000470835829
+    expenses:food-and-groceries:delilife   220.00 php
+    assets:ewallet:gcash      -220.00 php
+
+2026-02-12 Payment to Halfdozenplusone | Ref: 0000472191054
+    expenses:food-and-groceries:delilife   260.00 php
+    assets:ewallet:gcash      -260.00 php
+
+2026-02-13 Payment to Halfdozenplusone | Ref: 0000475782691
+    expenses:food-and-groceries:delilife   450.00 php
+    assets:ewallet:gcash      -450.00 php
+
+2026-02-14 Payment to Halfdozenplusone | Ref: 0000479693574
+    expenses:food-and-groceries:delilife   200.00 php
+    assets:ewallet:gcash      -200.00 php
+
+2026-02-15 Payment to Bancnet P2M Send | Ref: 0000481532715
+    expenses:subscriptions:lista   149.00 php
+    assets:ewallet:gcash      -149.00 php
+
+2026-02-16 Payment to Halfdozenplusone | Ref: 0000487554434
+    expenses:food-and-groceries:delilife   200.00 php
+    assets:ewallet:gcash      -200.00 php
+
+2026-02-17 Payment to 7 Eleven Cityland Pioneer | Ref: 0000491574233
+    expenses:vices:smoking   179.00 php
+    assets:ewallet:gcash      -179.00 php
+
+2026-02-17 Payment to Bellyrub Pet Ser 1201 | Ref: 0000491961419
+    expenses:dog:opex   540.00 php
+    assets:ewallet:gcash      -540.00 php
+
+2026-02-18 Payment to Halfdozenplusone | Ref: 0000494603905
+    expenses:food-and-groceries:delilife   260.00 php
+    assets:ewallet:gcash      -260.00 php
+
+2026-02-19 Transfer from 09266725855 to 09604750645 | Ref: 4037979631196
+    expenses:food-and-groceries:fatmart   70.00 php
+    assets:ewallet:gcash                 -70.00 php
+
+2026-02-21 Bills Payment to Autosweep RFID | Ref: 0000403835543
+    expenses:car:toll   1,010.00 php
+    assets:ewallet:gcash      -1,010.00 php
+
+2026-02-24 Payment to Halfdozenplusone | Ref: 0000415275771
+    expenses:food-and-groceries:delilife   220.00 php
+    assets:ewallet:gcash      -220.00 php
+
+2026-02-27 Received GCash from Seabank with account ending in 9211 and invno:20260227LAUIPHM2XXXB000000276933995 | Ref: 4038232508876
+    assets:ewallet:gcash   5,000.00 php
+    assets:bank:seabank   -5,000.00 php
+
+2026-02-27 Payment to UJ Sunshine 100 | Ref: 0000426136392
+    expenses:vices:smoking   984.00 php
+    assets:ewallet:gcash      -984.00 php
+
+2026-02-27 Payment to Bellyrub Pet Ser 1201 | Ref: 0000427176174
+    expenses:dog:opex   750.00 php
+    assets:ewallet:gcash      -750.00 php
+
+2026-02-28 Payment to Bellyrub Pet Ser 1201 | Ref: 0000431481667
+    expenses:dog:opex   250.00 php
+    assets:ewallet:gcash      -250.00 php
+
+2026-03-01 Transfer from 09266725855 to 09053220474 | Ref: 4038313454462
+    expenses:food-and-groceries:snacks   100.00 php
+    assets:ewallet:gcash                -100.00 php
+
+2026-03-01 Transfer from 09266725855 to 09053220474 | Ref: 4038313953656
+    expenses:food-and-groceries:snacks   250.00 php
+    assets:ewallet:gcash                -250.00 php
+
+2026-03-01 Transfer from 09266725855 to 09772408328 | Ref: 4038313970591
+    expenses:food-and-groceries:snacks   160.00 php
+    assets:ewallet:gcash                -160.00 php
+
+2026-03-01 Transfer from 09266725855 to 09763801530 | Ref: 4038314073860
+    expenses:food-and-groceries:snacks   70.00 php
+    assets:ewallet:gcash                -70.00 php
+
+2026-03-01 Transfer from 09266725855 to 09925799768 | Ref: 4038314185888
+    expenses:food-and-groceries:snacks   100.00 php
+    assets:ewallet:gcash                -100.00 php
+
+2026-03-02 Lista | Ref: 0000437172020
+    expenses:subscriptions:lista   499.00 php
+    assets:ewallet:gcash      -499.00 php
+
+2026-03-02 Transfer from 09266725855 to 09178167962 | Ref: 4038352991442
+    expenses:food-and-groceries:snacks   165.00 php
+    assets:ewallet:gcash                -165.00 php
+
+2026-03-02 Transfer from 09266725855 to 09614545116 | Ref: 4038353025170
+    expenses:food-and-groceries:snacks   130.00 php
+    assets:ewallet:gcash                -130.00 php
+
+2026-03-02 Transfer from 09266725855 to 09420597990 | Ref: 4038353062733
+    expenses:food-and-groceries:snacks   30.00 php
+    assets:ewallet:gcash                -30.00 php
+
+2026-03-02 Transfer from 09266725855 to 09275289036 | Ref: 4038353243973
+    expenses:food-and-groceries:snacks   55.00 php
+    assets:ewallet:gcash                -55.00 php
+
+2026-03-02 Transfer from 09266725855 to 09614545116 | Ref: 4038353621052
+    expenses:food-and-groceries:snacks   30.00 php
+    assets:ewallet:gcash                -30.00 php
+
+2026-03-02 Transfer from 09266725855 to 09420597990 | Ref: 4038353849364
+    expenses:food-and-groceries:snacks   30.00 php
+    assets:ewallet:gcash                -30.00 php
+
+2026-03-04 Balut
+    expenses:food-and-groceries:snacks  28.00 php
+    assets:ewallet:gcash

@@ -1,0 +1,44 @@
+2026-01-01 starting balances
+    assets:cash:php                      1000 php
+    assets:cash:hkd                      7806.40 php
+    assets:bank:citi                   305374.15 php
+    assets:bank:mox                        13.68 php
+    assets:bank:bdo                     54585.01 php
+    assets:bank:security-bank           20979.22 php
+    assets:bank:security-bank-ess      803405.94 php
+    assets:bank:maya                     6258.60 php
+    assets:bank:maya-security-deposit  252928.70 php
+    assets:bank:gotyme                   2911.84 php
+    assets:bank:seabank                 19146.64 php
+    assets:bank:unionbank-checking      46106.38 php
+    assets:bank:unionbank-playdebit      3001.67 php
+    assets:bank:ownbank                 -2153.67 php
+    assets:bank:cimb-upsave               297.77 php
+    assets:bank:cimb-gcash                292.27 php
+    assets:ewallet:gcash                  832.13 php
+    assets:ewallet:grabpay                120.25 php
+    assets:ewallet:octopus-samsung        535.51 php
+    assets:ewallet:octopus               5590.24 php
+    equity:starting-balances
+
+2026-01-01 starting balances
+    liabilities:credit-card:unionbank             -51544.06 php
+    liabilities:credit-card:maya-landers            -392.73 php
+    liabilities:credit-card:maya-black             13670.00 php
+    liabilities:credit-card:eastwest               -1263.35 php
+    liabilities:credit-card:citi                       0 php
+    liabilities:credit-card:amex                   -3864.74 php
+    liabilities:credit-card:standard-chartered    -19992.31 php
+    liabilities:credit-card:mox                  -107546.14 php
+    liabilities:loans:citi-loan                  -201939.37 php
+    liabilities:loans:citi-loan-2               -1510239.40 php
+    liabilities:loans:standard-chartered         -537378.34 php
+    liabilities:loans:mox                       -4971507.57 php
+    liabilities:loans:bdo                       -3425364.31 php
+    assets:real-estate:sheridan-1402             6500000 php
+    assets:real-estate:sheridan-4305             5551040.57 php
+    assets:stocks:colfi                          1546094.06 php
+    assets:stocks:ibkr                               493.04 php
+    assets:misc:pagibig                            92575.47 php
+    assets:misc:mpf                              515,406.41 hkd  @@  3886164.32 php
+    equity:historical-balances

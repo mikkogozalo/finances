@@ -1,0 +1,17 @@
+; Contains all ColFinancial reconcilation records
+
+2026-03-05 P/L
+    assets:stocks:colfi  = 1,624,338.48 php
+    income:investment:colfi
+
+2026-03-05 P/L
+    assets:stocks:ibkr  = 20277 hkd
+    income:investment:ibkr
+
+2026-03-06 P/L
+    assets:stocks:colfi  = 1,616,766.51 php
+    income:investment:colfi
+
+2026-03-06 P/L
+    assets:stocks:ibkr  = 20149 hkd
+    income:investment:ibkr
